@@ -148,13 +148,13 @@ On a phone, leave the cellular data limit on unless you have unlimited data.
 
 ## 8. Request a movie or show
 
-Want something I don't have? Use my request site, Overseerr (you may also see it called **Seerr**).
+Want something I don't have? Ask for it on my request site, **Seerr** (I still call it Overseerr).
 
 1. Open the request link I sent you.
-2. Choose **Sign in with Plex** and use the same account.
+2. Log in with your Plex account: skip the email and password boxes and click the **Plex** button under them.
 3. Search for the title and click **Request**.
 
-Once it's added, it appears in Movies or TV Shows.
+Once it's added, it appears in Plex. For shows, request status and reporting problems, see the **[full request guide](REQUESTS.md)**.
 
 ---
 
@@ -189,4 +189,4 @@ Send me the device you're using, the step you're on and a photo of the screen.
 
 ---
 
-*Last updated 12/22/2026. Plex changes its menus often. If a step doesn't match what you see, tell me and I'll fix it.*
+*Last updated 12/23/2026. Plex changes its menus often. If a step doesn't match what you see, tell me and I'll fix it.*
