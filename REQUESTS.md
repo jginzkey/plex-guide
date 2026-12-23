@@ -49,7 +49,7 @@ Check the year and poster before you pick, since remakes often share a title.
 
 <img src="images/11-seerr-confirm-movie.png" alt="Request Movie window with the second Request button highlighted" width="480">
 
-That's it. Requests are approved automatically, so you don't have to wait for me. If you see an **Advanced** section, leave it alone; the defaults are right.
+That's it. Requests are approved automatically, so you don't have to wait for me.
 
 ## 4. Request a show
 
@@ -75,7 +75,7 @@ The label on the title's page tells you where it stands:
 | **Available** | Ready to watch in Plex |
 | **Deleted** | I had it and removed it. You can request it again |
 
-To see a list, open **Requests** (the clock icon on a phone). **It will look empty at first**, because it only shows requests waiting for approval. Click **Show All Requests**, or change **Pending** to **All**.
+To see a list of everything you've asked for, open **Requests** (the clock icon on a phone). **It will look empty at first**, because it only shows requests waiting for approval. Click **Show All Requests**, or change **Pending** to **All**.
 
 <img src="images/13-seerr-requests.png" alt="Requests page with the Pending filter, Show All Requests button and clock icon highlighted" width="480">
 
