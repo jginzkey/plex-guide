@@ -92,10 +92,21 @@ Wrong language, no sound, bad subtitles or a file that won't play? Tell me throu
 
 <img src="images/14-seerr-report-button.png" alt="Title page with the yellow warning button highlighted" width="480">
 
-3. Choose **Video**, **Audio**, **Subtitle** or **Other**. For a show, pick the season and episode too.
-4. Describe what's wrong and click **Submit Issue**.
+3. **For a show, set the season and episode first.** The form starts on **All Seasons** or **All Episodes**, which doesn't tell me what's broken. Pick the season under **Affected Season**, and then the episode under **Affected Episode**. The episode box may not appear until you pick a season.
+
+<img src="images/16-seerr-season-episode.png" alt="Report form for a show with the Affected Season and Affected Episode boxes highlighted" width="480">
+
+4. Choose **Video**, **Audio**, **Subtitle** or **Other**.
+5. Under **What's wrong?**, describe the problem. **For a show, type the season and episode here too**, then click **Submit Issue**.
 
 <img src="images/15-seerr-report-form.png" alt="Report an Issue window with Video, Audio, Subtitle and Other options" width="480">
+
+**A good report tells me exactly where to look:**
+
+- "Season 2, Episode 5: no sound after about 12 minutes. Watching on a Roku."
+- "Season 1, all episodes: subtitles are a few seconds late."
+
+**Not helpful:** "It's broken" or "The show won't play." I can't tell which episode to fix, so I'll have to ask you.
 
 The button only appears on titles that are already available. If **everything** is buffering or blurry, it's probably a quality setting: see [Fix the picture quality](README.md#7-fix-the-picture-quality).
 
