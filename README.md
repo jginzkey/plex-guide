@@ -151,7 +151,7 @@ On a phone, leave the cellular data limit on unless you have unlimited data.
 Want something I don't have? Ask for it on my request site, **Seerr** (I still call it Overseerr).
 
 1. Open the request link I sent you.
-2. Log in with your Plex account: skip the email and password boxes and click the **Plex** button under them.
+2. Click **Login with Plex** and use the same account.
 3. Search for the title and click **Request**.
 
 Once it's added, it appears in Plex. For shows, request status and reporting problems, see the **[full request guide](REQUESTS.md)**.

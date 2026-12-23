@@ -20,13 +20,12 @@ Can't find something on my Plex server? Ask for it on my request site. It's call
 **Log in with your Plex account.** It must be the same account that accepted my invite, because that's what gives you permission to request.
 
 1. Open the request link I sent you. It works in any browser, on a phone or a computer.
-2. **Skip the Email Address and Password boxes.** Your Plex password won't work there.
-3. Under **Or sign in with**, click the **Plex** button at the bottom.
-4. A Plex window opens. Sign in the same way you do for Plex, and approve it if asked.
+2. Click **Login with Plex**.
+3. A Plex window opens. Sign in the same way you do for Plex, and approve it if asked.
 
-<img src="images/09-seerr-login.png" alt="Seerr login page with the Plex button highlighted below the email and password form" width="380">
+<img src="images/09-seerr-login.png" alt="Seerr login page with the Login with Plex button highlighted" width="380">
 
-There's no separate account to create.
+There's no separate account to create. **Had a password for this site before?** It no longer works. Use Plex instead, and your old requests should still be there.
 
 **Tip:** bookmark the page, or use your phone browser's **Add to Home screen** option so it opens like an app.
 
@@ -114,13 +113,16 @@ The button only appears on titles that are already available. If **everything** 
 
 ## Troubleshooting
 
-**It says my username or password is incorrect.**
-You're using the wrong boxes. Ignore the email and password form and click the **Plex** button under it.
+**My old password doesn't work.**
+The site only uses Plex sign-in now. Click **Login with Plex**.
 
-**The Plex button doesn't let me in.**
+**It says Access denied.**
 Use the Plex account that accepted my invite, not a second one. If you haven't accepted it yet, do [step 3 of the Plex guide](README.md#3-check-that-the-invite-was-accepted) first.
 
-**Nothing happens when I click the Plex button.**
+**My old requests are missing.**
+Your Plex account probably uses a different email address than your old login. Tell me which one you used and I'll sort it out.
+
+**Nothing happens when I click Login with Plex.**
 Your browser may be blocking the pop-up window. Allow pop-ups for the site and try again.
 
 **The page won't load.**
